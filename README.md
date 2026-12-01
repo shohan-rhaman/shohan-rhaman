@@ -1,41 +1,48 @@
 # Hi, I'm Shohanur Rahman 👋
 
-### AI Automation Engineer | n8n | LLMs | API Integration
+### AI Automation Engineer | n8n | LLMs | API Integration | Full-Stack Systems
 
-I build automation workflows that connect applications, streamline business processes, and reduce repetitive manual work.
+I design and build AI-powered automation systems that connect your tools, data, and business processes—turning repetitive work into reliable, scalable workflows.
 
-My focus is on workflow automation, API integrations, and AI-powered systems. I use n8n, JavaScript, Node.js, webhooks, and databases to build workflows that process data and connect different services.
-
-I'm also exploring LLMs, RAG, and AI agents to create more intelligent and useful automation solutions.
-
-## 🛠️ Tech Stack
-
-- **Automation:** n8n, Workflow Automation, Webhooks
-- **AI:** LLMs, RAG, AI Agents
-- **Backend:** JavaScript, Node.js, Express.js, REST APIs
-- **Database:** PostgreSQL, SQL
-- **Web Technologies:** React.js, Next.js, Tailwind CSS
-- **Other:** Authentication, Data Validation, DSA, Python Fundamentals
-
-## 🚀 Areas of Focus
-
-- Business Process & Workflow Automation
-- API Integration and Data Processing
-- Lead Management & CRM Automation
-- AI-Powered Workflows and LLM Integration
-- Reliable Automation with Error Handling and Validation
-
-## 📌 Featured Projects
-
-Explore my repositories for hands-on work involving workflow automation, API integrations, data processing, and AI-powered applications.
-
-*I continuously learn, experiment, and build practical solutions to real-world problems.*
-
-## 🌐 Connect With Me
-
-- **GitHub:** [shohan-rhaman](https://github.com/shohan-rhaman)
-- **Portfolio:** [shohanurrahman.com](https://shohanurrahman.com)
+- 🔭 **Focus:** Workflow Automation, AI Agents, RAG Pipelines, and System Integrations
+- 💡 **Philosophy:** *Less manual work. More control.* Practical, maintainable automation built around real business operations.
+- 🌐 **Portfolio:** [shohanurrahman.com](https://shohanurrahman.com)
 
 ---
 
-*Building practical automation systems that make work simpler and more efficient.*
+## 🛠️ Tech Stack
+
+- **Automation & Integration:** n8n, Make, Zapier, Webhooks, REST APIs
+- **AI & LLMs:** OpenAI, Claude, Gemini, Llama, RAG, AI Agents
+- **Backend & Languages:** JavaScript, Node.js, Express.js, Python
+- **Frontend:** Next.js, React.js, Tailwind CSS
+- **Databases & Infrastructure:** PostgreSQL, MySQL, MongoDB, Docker
+
+---
+
+## 🚀 What I Build
+
+- **Connect Your Systems:** Unifying APIs, webhooks, databases, and CRMs into a single connected ecosystem.
+- **Automate Repetitive Work:** End-to-end lead capture, order processing, task routing, and automated follow-ups.
+- **Add Intelligence With AI:** Smart classification, document/data analysis, and autonomous decision-making workflows.
+- **Build Systems That Scale:** Multi-tenant architectures with structured data, robust error handling, and validation.
+
+---
+
+## 📌 Featured Systems & Case Studies
+
+- **[Real Estate AI SaaS Architecture](https://github.com)** — System architecture, multi-tenant database design, and n8n RAG automation workflows for real estate lead management (`n8n` • `Next.js` • `PostgreSQL`).
+- **E-Commerce Automation Suite** — Automated order processing, inventory synchronization, and customer notifications (`Shopify` • `n8n` • `Node.js`).
+- **Smart Lead Management System** — Automated lead tracking, qualification, and real-time pipeline insights (`React.js` • `Tailwind CSS` • `MongoDB`).
+
+---
+
+## 🌐 Connect With Me
+
+- **Portfolio:** [shohanurrahman.com](https://shohanurrahman.com)
+- **GitHub:** [@shohan-rhaman](https://github.com)
+- **Email:** shohanurrahman.contact@gmail.com
+
+---
+
+*Building intelligent automation systems that simplify operations and drive real business value.*
